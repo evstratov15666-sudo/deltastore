@@ -1,0 +1,1250 @@
+{
+  "version": 1,
+  "updated": "2026-12-02",
+  "repo": "evstratov15666-sudo/deltastore",
+  "games": [
+    {
+      "id": "bonetale",
+      "title": "Bonetale",
+      "package": "com.rewase.bonetale",
+      "versionName": "1.7.2",
+      "versionCode": 75,
+      "sizeBytes": 179093057,
+      "category": "undertale",
+      "categories": [
+        "undertale"
+      ],
+      "icon": "icons/bonetale.png",
+      "file": "bonetale.apk",
+      "sha256": "58031df85aaecb76a4f0453d7a45ba4bdc30c32c68f7ee98d3ce1c570598decc",
+      "url": "https://github.com/evstratov15666-sudo/deltastore/releases/download/undertale/bonetale.apk",
+      "descRu": "Р¤Р°РЅ-РёРіСЂР° РїРѕ Undertale РѕС‚ Rewase: Р±РѕРё, РёСЃСЃР»РµРґРѕРІР°РЅРёСЏ Рё Р·РЅР°РјРµРЅРёС‚С‹Рµ РїРµСЂСЃРѕРЅР°Р¶Рё.",
+      "descEn": "An Undertale fan game by Rewase: battles, exploration and iconic characters.",
+      "tags": [
+        "Undertale",
+        "adventure"
+      ],
+      "author": "Rewase",
+      "featured": false
+    },
+    {
+      "id": "dusttale-disbelief",
+      "title": "DUSTTALE: DISBELIEF вЂ” The Murderer Path",
+      "package": "com.spiderweb.dmp",
+      "versionName": "v0.1.101226.",
+      "versionCode": 1,
+      "sizeBytes": 197414051,
+      "category": "undertale",
+      "categories": [
+        "undertale"
+      ],
+      "icon": "icons/dusttale-disbelief.png",
+      "file": "dusttale-disbelief.apk",
+      "sha256": "ac4dbbfa9040e54211d59136ff17dfb03d690074084037233f24debe39afd535",
+      "url": "https://github.com/evstratov15666-sudo/deltastore/releases/download/undertale/dusttale-disbelief.apk",
+      "descRu": "РњСЂР°С‡РЅР°СЏ AU РїРѕ Undertale: РїСѓС‚СЊ СѓР±РёР№С†С‹, С‚СЏР¶С‘Р»С‹Рµ Р±РѕРё Рё РёСЃС‚РѕСЂРёСЏ РЎР°РЅСЃР°.",
+      "descEn": "A dark Undertale AU: the murderer path, tough battles and Sans's story.",
+      "tags": [
+        "Undertale",
+        "AU",
+        "hardcore"
+      ],
+      "author": "fan community",
+      "featured": false
+    },
+    {
+      "id": "echoes-of-the-glacier",
+      "title": "Echoes of the Glacier",
+      "package": "com.EchoesoftheGlaciermobile",
+      "versionName": "1.0.0",
+      "versionCode": 10000,
+      "sizeBytes": 153966460,
+      "category": "undertale",
+      "categories": [
+        "undertale"
+      ],
+      "icon": "icons/echoes-of-the-glacier.png",
+      "file": "echoes-of-the-glacier.apk",
+      "sha256": "e5502f6980c046269d6e92e249bfd8169bd20582606c7f460a6acf5f65c201b4",
+      "url": "https://github.com/evstratov15666-sudo/deltastore/releases/download/undertale/echoes-of-the-glacier.apk",
+      "descRu": "РђС‚РјРѕСЃС„РµСЂРЅР°СЏ С„Р°РЅ-РёРіСЂР° РїРѕ Undertale СЃ Р»РµРґСЏРЅС‹РјРё Р»РѕРєР°С†РёСЏРјРё.",
+      "descEn": "An atmospheric Undertale fan game with icy locations.",
+      "tags": [
+        "Undertale",
+        "story"
+      ],
+      "author": "fan community",
+      "featured": false
+    },
+    {
+      "id": "inverted-fate",
+      "title": "Inverted Fate: Interactive Chapter Pack",
+      "package": "Com.IlkaPorts.InvertedFatePack",
+      "versionName": "1.0.0",
+      "versionCode": 1000000,
+      "sizeBytes": 91740735,
+      "category": "undertale",
+      "categories": [
+        "undertale"
+      ],
+      "icon": "icons/inverted-fate.png",
+      "file": "inverted-fate.apk",
+      "sha256": "0182e25117e1bb42e357994f5f236e134058e0a58e5df45774067ede71982de4",
+      "url": "https://github.com/evstratov15666-sudo/deltastore/releases/download/undertale/inverted-fate.apk",
+      "descRu": "РРЅС‚РµСЂР°РєС‚РёРІРЅР°СЏ РіР»Р°РІР° РїРѕ AU Inverted Fate, РіРґРµ РїСЂРёРІС‹С‡РЅР°СЏ РёСЃС‚РѕСЂРёСЏ РїРѕС€Р»Р° РёРЅР°С‡Рµ.",
+      "descEn": "An interactive chapter of the Inverted Fate AU, where the familiar story went differently.",
+      "tags": [
+        "Undertale",
+        "AU",
+        "story"
+      ],
+      "author": "IlkaPorts",
+      "featured": false
+    },
+    {
+      "id": "morningstar",
+      "title": "Morningstar",
+      "package": "org.morningstar.episode1",
+      "versionName": "1.1-@TeamVedge",
+      "versionCode": 7,
+      "sizeBytes": 118360864,
+      "category": "undertale",
+      "categories": [
+        "undertale"
+      ],
+      "icon": "icons/morningstar.png",
+      "file": "morningstar.apk",
+      "sha256": "4acfe09b6fb316b7871cfb0c2bfd5b4bd9e66fcab654822e60756063db56658f",
+      "url": "https://github.com/evstratov15666-sudo/deltastore/releases/download/undertale/morningstar.apk",
+      "descRu": "Р¤Р°РЅ-Р±РѕСЃСЃ-С„Р°Р№С‚ РїРѕ Undertale РѕС‚ TeamVedge.",
+      "descEn": "An Undertale fan boss fight by TeamVedge.",
+      "tags": [
+        "Undertale",
+        "boss"
+      ],
+      "author": "TeamVedge",
+      "featured": false
+    },
+    {
+      "id": "undertale-build-1",
+      "title": "UNDERTALE (build 1)",
+      "package": "com.jockeholm.undertale",
+      "versionName": "2.0.0",
+      "versionCode": 2000000,
+      "sizeBytes": 149203506,
+      "category": "undertale",
+      "categories": [
+        "undertale"
+      ],
+      "icon": "icons/undertale-build-1.png",
+      "file": "undertale-build-1.apk",
+      "sha256": "4f35be56a010c52eb2a1ab5196eb374e14ec9c82bde01fdd921b7176e4424abf",
+      "url": "https://github.com/evstratov15666-sudo/deltastore/releases/download/undertale/undertale-build-1.apk",
+      "descRu": "РљР»Р°СЃСЃРёС‡РµСЃРєРёР№ Android-РїРѕСЂС‚ Undertale РѕС‚ Jockeholm, СЃР±РѕСЂРєР° 1. Р’РµСЂСЃРёСЏ 2.0.0.",
+      "descEn": "The classic Undertale Android port by Jockeholm, build 1. Version 2.0.0.",
+      "tags": [
+        "Undertale",
+        "port",
+        "featured"
+      ],
+      "author": "Jockeholm",
+      "featured": true
+    },
+    {
+      "id": "undertale-build-2",
+      "title": "UNDERTALE (build 2)",
+      "package": "com.jockeholm.undertale",
+      "versionName": "2.0.0",
+      "versionCode": 2000000,
+      "sizeBytes": 142305842,
+      "category": "undertale",
+      "categories": [
+        "undertale"
+      ],
+      "icon": "icons/undertale-build-2.png",
+      "file": "undertale-build-2.apk",
+      "sha256": "7c5a30bab012b3cfa84128cc77e4badb79e2e797bdedcb734688f3572a99df7f",
+      "url": "https://github.com/evstratov15666-sudo/deltastore/releases/download/undertale/undertale-build-2.apk",
+      "descRu": "Р’С‚РѕСЂР°СЏ СЃР±РѕСЂРєР° Android-РїРѕСЂС‚Р° Undertale РѕС‚ Jockeholm. РўРѕС‚ Р¶Рµ РїР°РєРµС‚, С‡С‚Рѕ Сѓ СЃР±РѕСЂРєРё 1.",
+      "descEn": "The second build of Jockeholm's Undertale Android port. Shares its package with build 1.",
+      "tags": [
+        "Undertale",
+        "port"
+      ],
+      "author": "Jockeholm",
+      "featured": false
+    },
+    {
+      "id": "randomizer",
+      "title": "Undertale Randomizer",
+      "package": "Gms2.Nikita.Gameundrandomizer",
+      "versionName": "1.0.0",
+      "versionCode": 10000000,
+      "sizeBytes": 139541543,
+      "category": "undertale",
+      "categories": [
+        "undertale"
+      ],
+      "icon": "icons/randomizer.png",
+      "file": "randomizer.apk",
+      "sha256": "eddc75cee4b82ceca071f946b18099c4befbb2ec6d68be4f1626190a100829ca",
+      "url": "https://github.com/evstratov15666-sudo/deltastore/releases/download/undertale/randomizer.apk",
+      "descRu": "Р Р°РЅРґРѕРјР°Р№Р·РµСЂ Undertale: СЃР»СѓС‡Р°Р№РЅС‹Рµ СЃРѕР±С‹С‚РёСЏ, РїСЂРµРґРјРµС‚С‹ Рё РїРѕСЂСЏРґРѕРє РІСЃС‚СЂРµС‡.",
+      "descEn": "An Undertale randomizer: random events, items and encounter order.",
+      "tags": [
+        "Undertale",
+        "randomizer"
+      ],
+      "author": "Nikita",
+      "featured": false
+    },
+    {
+      "id": "bits-and-pieces",
+      "title": "Undertale: Bits and Pieces 4.2.3",
+      "package": "com.Booker.UndertaleBitsAndPieces",
+      "versionName": "4.2.3",
+      "versionCode": 2000000,
+      "sizeBytes": 200420745,
+      "category": "undertale",
+      "categories": [
+        "undertale"
+      ],
+      "icon": "icons/bits-and-pieces.png",
+      "file": "bits-and-pieces.apk",
+      "sha256": "f2db284a6c2a28e8432e17bb66013cb9fd02796077a2a55a1abfdbb4302c9e7a",
+      "url": "https://github.com/evstratov15666-sudo/deltastore/releases/download/undertale/bits-and-pieces.apk",
+      "descRu": "Р¤Р°РЅ-РїРµСЂРµРѕСЃРјС‹СЃР»РµРЅРёРµ Undertale СЃ РґРѕРїРѕР»РЅРёС‚РµР»СЊРЅС‹РјРё РґРµС‚Р°Р»СЏРјРё Рё РєРѕРЅС‚РµРЅС‚РѕРј. Р’РµСЂСЃРёСЏ 4.2.3.",
+      "descEn": "A fan reimagining of Undertale with extra details and content. Version 4.2.3.",
+      "tags": [
+        "Undertale",
+        "remake"
+      ],
+      "author": "Booker",
+      "featured": false
+    },
+    {
+      "id": "but-you-spamton",
+      "title": "Undertale: but you play as Spamton",
+      "package": "Gms2.Nikita.Gameundebutlporusna",
+      "versionName": "1.0.0",
+      "versionCode": 10000000,
+      "sizeBytes": 152595267,
+      "category": "undertale",
+      "categories": [
+        "undertale",
+        "butyou"
+      ],
+      "icon": "icons/but-you-spamton.png",
+      "file": "but-you-spamton.apk",
+      "sha256": "410c42901e583cb67411c0cb13767d779c74d986ef1e927eb46edc959d3db77a",
+      "url": "https://github.com/evstratov15666-sudo/deltastore/releases/download/undertale/but-you-spamton.apk",
+      "descRu": "Undertale, РЅРѕ С‚С‹ РёРіСЂР°РµС€СЊ Р·Р° РЎРїР°РјС‚РѕРЅР°. РќРµР±РѕР»СЊС€Р°СЏ С€СѓС‚РѕС‡РЅР°СЏ AU.",
+      "descEn": "Undertale, but you play as Spamton. A short joke AU.",
+      "tags": [
+        "Undertale",
+        "Spamton",
+        "but you"
+      ],
+      "author": "Nikita",
+      "featured": true
+    },
+    {
+      "id": "choose-your-own-soul",
+      "title": "Undertale: Choose Your Own Soul",
+      "package": "Gms2.Nikita.Gameundertalebutlport",
+      "versionName": "1.0.0",
+      "versionCode": 10000000,
+      "sizeBytes": 139672387,
+      "category": "undertale",
+      "categories": [
+        "undertale"
+      ],
+      "icon": "icons/choose-your-own-soul.png",
+      "file": "choose-your-own-soul.apk",
+      "sha256": "9c7de169fb4085e209c5461aa00966931d8fad4adf2cae089277bf9f169897a3",
+      "url": "https://github.com/evstratov15666-sudo/deltastore/releases/download/undertale/choose-your-own-soul.apk",
+      "descRu": "Р’С‹Р±РµСЂРё С‚РёРї РґСѓС€Рё Рё РїСЂРѕР№РґРё РёСЃС‚РѕСЂРёСЋ РїРѕ Undertale СЃ СЂР°Р·РЅС‹РјРё СЃРїРѕСЃРѕР±РЅРѕСЃС‚СЏРјРё.",
+      "descEn": "Choose a soul type and play an Undertale story with different abilities.",
+      "tags": [
+        "Undertale",
+        "story"
+      ],
+      "author": "Nikita",
+      "featured": false
+    },
+    {
+      "id": "godhome",
+      "title": "Undertale: GODHOME",
+      "package": "com.UnderTaleGodHomeSmashyPort",
+      "versionName": "4.1.0",
+      "versionCode": 4001000,
+      "sizeBytes": 174904368,
+      "category": "undertale",
+      "categories": [
+        "undertale"
+      ],
+      "icon": "icons/godhome.png",
+      "file": "godhome.apk",
+      "sha256": "a1c31f10a4435234dcb7c66127077a47864f56ebda934b21d86602dc49f8e016",
+      "url": "https://github.com/evstratov15666-sudo/deltastore/releases/download/undertale/godhome.apk",
+      "descRu": "Р‘РѕСЃСЃ-СЂР°С€ РїРѕ Undertale: СЃСЂР°Р¶Р°Р№СЃСЏ СЃ СѓСЃРёР»РµРЅРЅС‹РјРё РІРµСЂСЃРёСЏРјРё Р·РЅР°РєРѕРјС‹С… РІСЂР°РіРѕРІ.",
+      "descEn": "An Undertale boss rush: fight powered-up versions of familiar enemies.",
+      "tags": [
+        "Undertale",
+        "boss rush"
+      ],
+      "author": "SmashyPort",
+      "featured": false
+    },
+    {
+      "id": "magmatomb",
+      "title": "UNDERTALE: MAGMATOMB",
+      "package": "Gms2.Nikita.Gameundenomagmat",
+      "versionName": "1.0.0",
+      "versionCode": 10000000,
+      "sizeBytes": 140090407,
+      "category": "undertale",
+      "categories": [
+        "undertale"
+      ],
+      "icon": "icons/magmatomb.png",
+      "file": "magmatomb.apk",
+      "sha256": "338d0493732a14cf28789bdf056e1f9189f96fcc4cc364f9232d25b09eb5bce1",
+      "url": "https://github.com/evstratov15666-sudo/deltastore/releases/download/undertale/magmatomb.apk",
+      "descRu": "Р¤Р°РЅ-Р±РѕСЃСЃ РїРѕ Undertale СЃ Р»Р°РІРѕРІРѕР№ Р°С‚РјРѕСЃС„РµСЂРѕР№.",
+      "descEn": "An Undertale fan boss with a lava atmosphere.",
+      "tags": [
+        "Undertale",
+        "boss"
+      ],
+      "author": "Nikita",
+      "featured": false
+    },
+    {
+      "id": "a-new-dragon",
+      "title": "A New Dragon",
+      "package": "com.bincez.and",
+      "versionName": "0.1.0",
+      "versionCode": 3000000,
+      "sizeBytes": 171886267,
+      "category": "deltarune",
+      "categories": [
+        "deltarune"
+      ],
+      "icon": "icons/a-new-dragon.png",
+      "file": "a-new-dragon.apk",
+      "sha256": "224501b15acaba48e9584184d8ed60d66940cbadf00daf63b0de5aa1dee8d122",
+      "url": "https://github.com/evstratov15666-sudo/deltastore/releases/download/deltarune/a-new-dragon.apk",
+      "descRu": "Р¤Р°РЅ-РёРіСЂР° РїРѕ Deltarune РѕС‚ TeamVedge: РЅРѕРІР°СЏ РёСЃС‚РѕСЂРёСЏ СЃ РґСЂР°РєРѕРЅРѕРј Рё Р·РЅР°РєРѕРјС‹РјРё РіРµСЂРѕСЏРјРё РўС‘РјРЅРѕРіРѕ РјРёСЂР°.",
+      "descEn": "A Deltarune fan game by TeamVedge: a new story with a dragon and familiar Dark World characters.",
+      "tags": [
+        "Deltarune",
+        "AU",
+        "story"
+      ],
+      "author": "TeamVedge",
+      "featured": false
+    },
+    {
+      "id": "darkest-fountain",
+      "title": "Darkest Fountain",
+      "package": "Gms2024.deltarunedarkestfountain",
+      "versionName": "1.0.0",
+      "versionCode": 1000000,
+      "sizeBytes": 164081112,
+      "category": "deltarune",
+      "categories": [
+        "deltarune"
+      ],
+      "icon": "icons/darkest-fountain.png",
+      "file": "darkest-fountain.apk",
+      "sha256": "28a0a6c49cab650609e50acb0a9dcc3f02a64ac83822252849449d3aea7c060e",
+      "url": "https://github.com/evstratov15666-sudo/deltastore/releases/download/deltarune/darkest-fountain.apk",
+      "descRu": "РњСЂР°С‡РЅРѕРµ РїСЂРёРєР»СЋС‡РµРЅРёРµ РїРѕ Deltarune: РёСЃСЃР»РµРґСѓР№ РўС‘РјРЅС‹Р№ РјРёСЂ Рё СЃСЂР°Р¶Р°Р№СЃСЏ СЃ РЅРѕРІС‹РјРё РІСЂР°РіР°РјРё.",
+      "descEn": "A darker Deltarune adventure: explore the Dark World and fight new enemies.",
+      "tags": [
+        "Deltarune",
+        "adventure"
+      ],
+      "author": "fan community",
+      "featured": false
+    },
+    {
+      "id": "delta-dojo-customizer-9",
+      "title": "DeltaDojo Customizer 9.0.0-MOD",
+      "package": "org.hndteam.deltarune",
+      "versionName": "9.0.0-MOD",
+      "versionCode": 8000000,
+      "sizeBytes": 442908735,
+      "category": "deltarune",
+      "categories": [
+        "deltarune"
+      ],
+      "icon": "icons/delta-dojo-customizer-9.png",
+      "file": "delta-dojo-customizer-9.apk",
+      "sha256": "b692d9eaf17d5c09ddc66fa664779be3f2fdc21f950c9bf3d7ccea862a5b9288",
+      "url": "https://github.com/evstratov15666-sudo/deltastore/releases/download/deltarune/delta-dojo-customizer-9.apk",
+      "descRu": "РњРѕРґРёС„РёРєР°С†РёСЏ Deltarune Dojo СЃ РЅР°СЃС‚СЂРѕР№РєРѕР№ Р±РѕР№С†РѕРІ Рё РЅРѕРІС‹РјРё РІРѕР·РјРѕР¶РЅРѕСЃС‚СЏРјРё. Р’РµСЂСЃРёСЏ 9.0.0-MOD.",
+      "descEn": "A Deltarune Dojo mod with fighter customization and extra features. Version 9.0.0-MOD.",
+      "tags": [
+        "Deltarune",
+        "mod",
+        "dojo"
+      ],
+      "author": "HND Team",
+      "featured": false
+    },
+    {
+      "id": "deltarune-9-mod",
+      "title": "Deltarune 9.0.0-MOD",
+      "package": "org.hndteam.deltarune",
+      "versionName": "9.0.0-MOD",
+      "versionCode": 8000000,
+      "sizeBytes": 449212479,
+      "category": "deltarune",
+      "categories": [
+        "deltarune"
+      ],
+      "icon": "icons/deltarune-9-mod.png",
+      "file": "deltarune-9-mod.apk",
+      "sha256": "0345582a099fdd321e31fa52495211bfad17ec5a7d6e1c7bda41acbcd29cfe79",
+      "url": "https://github.com/evstratov15666-sudo/deltastore/releases/download/deltarune/deltarune-9-mod.apk",
+      "descRu": "РњРѕРґРёС„РёС†РёСЂРѕРІР°РЅРЅР°СЏ СЃР±РѕСЂРєР° Deltarune 9.0.0 СЃ РґРѕРїРѕР»РЅРёС‚РµР»СЊРЅС‹Рј РєРѕРЅС‚РµРЅС‚РѕРј. РўРѕС‚ Р¶Рµ РїР°РєРµС‚, С‡С‚Рѕ Сѓ Dojo Customizer.",
+      "descEn": "A modified Deltarune 9.0.0 build with extra content. Shares its package with Dojo Customizer.",
+      "tags": [
+        "Deltarune",
+        "mod"
+      ],
+      "author": "HND Team",
+      "featured": true
+    },
+    {
+      "id": "axe-of-justice",
+      "title": "DELTARUNE: Axe of Justice",
+      "package": "com.android.DeltaruneAxeOfJustice",
+      "versionName": "1.0",
+      "versionCode": 1000001225,
+      "sizeBytes": 61330948,
+      "category": "deltarune",
+      "categories": [
+        "deltarune"
+      ],
+      "icon": "icons/axe-of-justice.png",
+      "file": "axe-of-justice.apk",
+      "sha256": "a6b1e950b0d7aadc747920e43c55ddde67b63dd75ceda8fbf76301b8378ac0b7",
+      "url": "https://github.com/evstratov15666-sudo/deltastore/releases/download/deltarune/axe-of-justice.apk",
+      "descRu": "Р¤Р°РЅ-РёРіСЂР° РїРѕ Deltarune СЃ Р±РѕРµРІРѕР№ СЃРёСЃС‚РµРјРѕР№ Рё Р°Р»СЊС‚РµСЂРЅР°С‚РёРІРЅРѕР№ РёСЃС‚РѕСЂРёРµР№. РљРѕСЂРѕС‚РєР°СЏ, РЅРѕ РЅР°СЃС‹С‰РµРЅРЅР°СЏ.",
+      "descEn": "A Deltarune fan game with a battle system and an alternate story. Short but intense.",
+      "tags": [
+        "Deltarune",
+        "battle"
+      ],
+      "author": "fan community",
+      "featured": false
+    },
+    {
+      "id": "deep-dreams",
+      "title": "Deltarune: Deep Dreams",
+      "package": "com.Kristal.DeltaruneDeepDreams",
+      "versionName": "1.0.3",
+      "versionCode": 1000003,
+      "sizeBytes": 221934302,
+      "category": "deltarune",
+      "categories": [
+        "deltarune"
+      ],
+      "icon": "icons/deep-dreams.png",
+      "file": "deep-dreams.apk",
+      "sha256": "5d8d0e8ff35d7a31831880f69312b2b3faac30db27bf1177bcc22a99a13d8701",
+      "url": "https://github.com/evstratov15666-sudo/deltastore/releases/download/deltarune/deep-dreams.apk",
+      "descRu": "РЎСЋСЂСЂРµР°Р»РёСЃС‚РёС‡РЅР°СЏ С„Р°РЅ-РёРіСЂР° РїРѕ Deltarune Рѕ СЃРЅР°С… Рё РўС‘РјРЅРѕРј РјРёСЂРµ.",
+      "descEn": "A surreal Deltarune fan game about dreams and the Dark World.",
+      "tags": [
+        "Deltarune",
+        "story"
+      ],
+      "author": "Kristal",
+      "featured": false
+    },
+    {
+      "id": "dojo-customizer-8",
+      "title": "Deltarune: Dojo Customizer 8.0.0",
+      "package": "org.hndteam.deltarunedojomod",
+      "versionName": "8.0.0",
+      "versionCode": 8000000,
+      "sizeBytes": 321970918,
+      "category": "deltarune",
+      "categories": [
+        "deltarune"
+      ],
+      "icon": "icons/dojo-customizer-8.png",
+      "file": "dojo-customizer-8.apk",
+      "sha256": "c8d5217861e11648678f4e334cf89cc7c52ab0dcac9488480654483dfd8dad20",
+      "url": "https://github.com/evstratov15666-sudo/deltastore/releases/download/deltarune/dojo-customizer-8.apk",
+      "descRu": "РћС‚РґРµР»СЊРЅР°СЏ РІРµСЂСЃРёСЏ Deltarune Dojo Customizer СЃ РЅР°СЃС‚СЂРѕР№РєРѕР№ РїРµСЂСЃРѕРЅР°Р¶РµР№ Рё Р±РѕС‘РІ. Р’РµСЂСЃРёСЏ 8.0.0.",
+      "descEn": "A separate Deltarune Dojo Customizer build with character and battle customization. Version 8.0.0.",
+      "tags": [
+        "Deltarune",
+        "mod",
+        "dojo"
+      ],
+      "author": "HND Team",
+      "featured": false
+    },
+    {
+      "id": "friendless",
+      "title": "DELTARUNE: Friendless",
+      "package": "com.android.DeltaruneFriendlessssssss",
+      "versionName": "1.0",
+      "versionCode": 1000001225,
+      "sizeBytes": 75601328,
+      "category": "deltarune",
+      "categories": [
+        "deltarune"
+      ],
+      "icon": "icons/friendless.png",
+      "file": "friendless.apk",
+      "sha256": "2d6563c14c684a361788a00b0b95f1290eac4f2b57c40d2e6f8b5bf6737feff1",
+      "url": "https://github.com/evstratov15666-sudo/deltastore/releases/download/deltarune/friendless.apk",
+      "descRu": "РђС‚РјРѕСЃС„РµСЂРЅР°СЏ С„Р°РЅ-РёРіСЂР° РїРѕ Deltarune РѕР± РѕРґРёРЅРѕС‡РµСЃС‚РІРµ Рё РўС‘РјРЅРѕРј РјРёСЂРµ.",
+      "descEn": "An atmospheric Deltarune fan game about loneliness and the Dark World.",
+      "tags": [
+        "Deltarune",
+        "story"
+      ],
+      "author": "fan community",
+      "featured": false
+    },
+    {
+      "id": "frozen-heart",
+      "title": "DELTARUNE: Frozen Heart",
+      "package": "com.DeltaruneFrozenHeart",
+      "versionName": "1.1.5",
+      "versionCode": 1001007,
+      "sizeBytes": 117728983,
+      "category": "deltarune",
+      "categories": [
+        "deltarune"
+      ],
+      "icon": "icons/frozen-heart.png",
+      "file": "frozen-heart.apk",
+      "sha256": "915a66ec5401cac4fb8fe19ad05c40f021ade442a304f099c7ade7c00ee16c34",
+      "url": "https://github.com/evstratov15666-sudo/deltastore/releases/download/deltarune/frozen-heart.apk",
+      "descRu": "Р¤Р°РЅ-РёРіСЂР° РїРѕ Deltarune СЃ С…РѕР»РѕРґРЅРѕР№ Р°С‚РјРѕСЃС„РµСЂРѕР№, РЅРѕРІС‹РјРё Р»РѕРєР°С†РёСЏРјРё Рё Р±РѕСЏРјРё.",
+      "descEn": "A Deltarune fan game with a frozen atmosphere, new locations and battles.",
+      "tags": [
+        "Deltarune",
+        "adventure"
+      ],
+      "author": "fan community",
+      "featured": false
+    },
+    {
+      "id": "fun-town",
+      "title": "DELTARUNE: Fun Town",
+      "package": "com.Kristal.DeltaruneFunTown",
+      "versionName": "0.9.0",
+      "versionCode": 9000,
+      "sizeBytes": 91325831,
+      "category": "deltarune",
+      "categories": [
+        "deltarune"
+      ],
+      "icon": "icons/fun-town.png",
+      "file": "fun-town.apk",
+      "sha256": "ce307d6ff752de2f06eacfa8f1177b50be7963ac78966715b20ccd9db8500d30",
+      "url": "https://github.com/evstratov15666-sudo/deltastore/releases/download/deltarune/fun-town.apk",
+      "descRu": "Р’РµСЃС‘Р»Р°СЏ С„Р°РЅ-РёРіСЂР° РїРѕ Deltarune: РіРѕСЂРѕРґРѕРє, РјРёРЅРё-РёРіСЂС‹ Рё Р·РЅР°РєРѕРјС‹Рµ РїРµСЂСЃРѕРЅР°Р¶Рё.",
+      "descEn": "A lighthearted Deltarune fan game: a town, mini-games and familiar characters.",
+      "tags": [
+        "Deltarune",
+        "mini-games"
+      ],
+      "author": "Kristal",
+      "featured": false
+    },
+    {
+      "id": "no-words-spoken",
+      "title": "DELTARUNE: No Words Spoken",
+      "package": "com.android.DeltaruneNoWordsSpoken",
+      "versionName": "1.0",
+      "versionCode": 1000001225,
+      "sizeBytes": 50403600,
+      "category": "deltarune",
+      "categories": [
+        "deltarune"
+      ],
+      "icon": "icons/no-words-spoken.png",
+      "file": "no-words-spoken.apk",
+      "sha256": "4a317707c4bda43bd5e629b0ce4552ccf0f3dc6158c1466b5c60a9aaa974e3b5",
+      "url": "https://github.com/evstratov15666-sudo/deltastore/releases/download/deltarune/no-words-spoken.apk",
+      "descRu": "РўРёС…Р°СЏ РёСЃС‚РѕСЂРёСЏ РїРѕ Deltarune, РіРґРµ РјРЅРѕРіРѕРµ РїРµСЂРµРґР°С‘С‚СЃСЏ Р±РµР· СЃР»РѕРІ.",
+      "descEn": "A quiet Deltarune story where much is told without words.",
+      "tags": [
+        "Deltarune",
+        "story"
+      ],
+      "author": "fan community",
+      "featured": false
+    },
+    {
+      "id": "party-spells",
+      "title": "Deltarune: Party Spells Improvement",
+      "package": "org.hndteam.deltarune",
+      "versionName": "9.0.0",
+      "versionCode": 8000000,
+      "sizeBytes": 550651705,
+      "category": "deltarune",
+      "categories": [
+        "deltarune"
+      ],
+      "icon": "icons/party-spells.png",
+      "file": "party-spells.apk",
+      "sha256": "2dd560e22e2b196fbb899e159115ea4ea92c0711394cf67f9f1412b5eb25cfe4",
+      "url": "https://github.com/evstratov15666-sudo/deltastore/releases/download/deltarune/party-spells.apk",
+      "descRu": "РњРѕРґ Deltarune, СѓР»СѓС‡С€Р°СЋС‰РёР№ Р·Р°РєР»РёРЅР°РЅРёСЏ С‡Р»РµРЅРѕРІ РѕС‚СЂСЏРґР°. Р’РµСЂСЃРёСЏ 9.0.0.",
+      "descEn": "A Deltarune mod that improves party members' spells. Version 9.0.0.",
+      "tags": [
+        "Deltarune",
+        "mod"
+      ],
+      "author": "HND Team",
+      "featured": false
+    },
+    {
+      "id": "platforming",
+      "title": "Deltarune: Platforming",
+      "package": "com.veghas.deltaplatforming",
+      "versionName": "1.0.2",
+      "versionCode": 1000002,
+      "sizeBytes": 19928139,
+      "category": "deltarune",
+      "categories": [
+        "deltarune"
+      ],
+      "icon": "icons/platforming.png",
+      "file": "platforming.apk",
+      "sha256": "f64a7af65d22bac68f26d51a4e9a120945342f39b373833501ec54c31a021b04",
+      "url": "https://github.com/evstratov15666-sudo/deltastore/releases/download/deltarune/platforming.apk",
+      "descRu": "РџР»Р°С‚С„РѕСЂРјРµСЂ РїРѕ Deltarune: РїСЂС‹РіР°Р№ РїРѕ РўС‘РјРЅРѕРјСѓ РјРёСЂСѓ Рё СЃРѕР±РёСЂР°Р№ РїСЂРµРґРјРµС‚С‹.",
+      "descEn": "A Deltarune platformer: jump through the Dark World and collect items.",
+      "tags": [
+        "Deltarune",
+        "platformer"
+      ],
+      "author": "fan community",
+      "featured": false
+    },
+    {
+      "id": "plugged-dream",
+      "title": "Deltarune: Plugged Dream",
+      "package": "com.Kristal.DeltarunePluggedDream",
+      "versionName": "1.3.0",
+      "versionCode": 1003000,
+      "sizeBytes": 50400855,
+      "category": "deltarune",
+      "categories": [
+        "deltarune"
+      ],
+      "icon": "icons/plugged-dream.png",
+      "file": "plugged-dream.apk",
+      "sha256": "fdecd323733f0f6bc482568b365bf8087256dea605b5a5c69be575d50fb39b64",
+      "url": "https://github.com/evstratov15666-sudo/deltastore/releases/download/deltarune/plugged-dream.apk",
+      "descRu": "Р¤Р°РЅ-РёРіСЂР° РїРѕ Deltarune СЃ РЅРµРѕРЅРѕРІРѕР№ Р°С‚РјРѕСЃС„РµСЂРѕР№ Рё РЅРµРѕР±С‹С‡РЅС‹РјРё Р±РѕСЏРјРё.",
+      "descEn": "A Deltarune fan game with a neon atmosphere and unusual battles.",
+      "tags": [
+        "Deltarune",
+        "battle"
+      ],
+      "author": "Kristal",
+      "featured": false
+    },
+    {
+      "id": "the-upper-hand",
+      "title": "Deltarune: The Upper Hand",
+      "package": "Gms2024.DeltaruneUpperHand.MobileByHadrian767GameBySadBread",
+      "versionName": "1.0.0",
+      "versionCode": 1000000,
+      "sizeBytes": 704650872,
+      "category": "deltarune",
+      "categories": [
+        "deltarune"
+      ],
+      "icon": "icons/the-upper-hand.png",
+      "file": "the-upper-hand.apk",
+      "sha256": "97f964c2861496d250e85174755b55fef101d69faf80daa530301b064599dc94",
+      "url": "https://github.com/evstratov15666-sudo/deltastore/releases/download/deltarune/the-upper-hand.apk",
+      "descRu": "РљСЂСѓРїРЅР°СЏ С„Р°РЅ-РёРіСЂР° РїРѕ Deltarune: Р°Р»СЊС‚РµСЂРЅР°С‚РёРІРЅС‹Р№ СЃСЋР¶РµС‚, Р±РѕРё Рё РёСЃСЃР»РµРґРѕРІР°РЅРёРµ.",
+      "descEn": "A large Deltarune fan game: an alternate plot, battles and exploration.",
+      "tags": [
+        "Deltarune",
+        "story",
+        "featured"
+      ],
+      "author": "Hadrian767 / SadBread",
+      "featured": true
+    },
+    {
+      "id": "vessel-vs-kris",
+      "title": "Deltarune: Vessel V.S Kris Remake",
+      "package": "com.android.deltarunvess.vskritport",
+      "versionName": "1.0.0",
+      "versionCode": 1000000,
+      "sizeBytes": 46759171,
+      "category": "deltarune",
+      "categories": [
+        "deltarune"
+      ],
+      "icon": "icons/vessel-vs-kris.png",
+      "file": "vessel-vs-kris.apk",
+      "sha256": "307c711e510c236a2037a41b5ba3d80e7b6ee5820a49a640bef60f87976c879e",
+      "url": "https://github.com/evstratov15666-sudo/deltastore/releases/download/deltarune/vessel-vs-kris.apk",
+      "descRu": "Р РµРјРµР№Рє Р±РѕСЏ Vessel РїСЂРѕС‚РёРІ РљСЂРёСЃ: РґРёРЅР°РјРёС‡РЅС‹Рµ СЃСЂР°Р¶РµРЅРёСЏ РїРѕ Deltarune.",
+      "descEn": "A remake of the Vessel vs Kris fight: fast Deltarune-style battles.",
+      "tags": [
+        "Deltarune",
+        "battle"
+      ],
+      "author": "fan community",
+      "featured": false
+    },
+    {
+      "id": "dojo-plus",
+      "title": "Dojo+",
+      "package": "com.bincez.d",
+      "versionName": "0.1.0",
+      "versionCode": 3000000,
+      "sizeBytes": 451236800,
+      "category": "deltarune",
+      "categories": [
+        "deltarune"
+      ],
+      "icon": "icons/dojo-plus.png",
+      "file": "dojo-plus.apk",
+      "sha256": "bff0bfc3de83086d4ac55f194b7db4c5269da9f14b7c30c69abb689699ddf0c1",
+      "url": "https://github.com/evstratov15666-sudo/deltastore/releases/download/deltarune/dojo-plus.apk",
+      "descRu": "Р Р°СЃС€РёСЂРµРЅРЅР°СЏ РІРµСЂСЃРёСЏ Deltarune Dojo РѕС‚ TeamVedge: Р±РѕР»СЊС€Рµ Р±РѕР№С†РѕРІ Рё РЅР°СЃС‚СЂРѕРµРє.",
+      "descEn": "An expanded Deltarune Dojo by TeamVedge: more fighters and options.",
+      "tags": [
+        "Deltarune",
+        "mod",
+        "dojo"
+      ],
+      "author": "TeamVedge",
+      "featured": false
+    },
+    {
+      "id": "dr-fight-sim",
+      "title": "DR Fight Sim",
+      "package": "com.deltarunesim.app",
+      "versionName": "1.0.1",
+      "versionCode": 1000001,
+      "sizeBytes": 8178052,
+      "category": "deltarune",
+      "categories": [
+        "deltarune"
+      ],
+      "icon": "icons/dr-fight-sim.png",
+      "file": "dr-fight-sim.apk",
+      "sha256": "79fc0a40c46776dca7fe8fd772ffb1193dc458101bf36a0541acf311bd685f3a",
+      "url": "https://github.com/evstratov15666-sudo/deltastore/releases/download/deltarune/dr-fight-sim.apk",
+      "descRu": "РЎРёРјСѓР»СЏС‚РѕСЂ Р±РѕС‘РІ РїРѕ Deltarune: РІС‹Р±РёСЂР°Р№ РїСЂРѕС‚РёРІРЅРёРєРѕРІ Рё РїСЂРѕРІРµСЂСЏР№ СЃРёР»С‹.",
+      "descEn": "A Deltarune battle simulator: pick opponents and test your strength.",
+      "tags": [
+        "Deltarune",
+        "battle",
+        "simulator"
+      ],
+      "author": "fan community",
+      "featured": false
+    },
+    {
+      "id": "floralrune",
+      "title": "Floralrune",
+      "package": "com.loveport.floralrune",
+      "versionName": "0.5.1",
+      "versionCode": 501,
+      "sizeBytes": 67018075,
+      "category": "deltarune",
+      "categories": [
+        "deltarune"
+      ],
+      "icon": "icons/floralrune.png",
+      "file": "floralrune.apk",
+      "sha256": "27398ea76adc7014db8465626c60a00621f6a7b32554b6229bd6c940efa2438d",
+      "url": "https://github.com/evstratov15666-sudo/deltastore/releases/download/deltarune/floralrune.apk",
+      "descRu": "Р¤Р°РЅ-РёРіСЂР° РїРѕ Deltarune СЃ Р¤Р»Р°СѓРё Рё С†РІРµС‚РѕС‡РЅРѕР№ Р°С‚РјРѕСЃС„РµСЂРѕР№.",
+      "descEn": "A Deltarune fan game with Flowey and a floral atmosphere.",
+      "tags": [
+        "Deltarune",
+        "AU"
+      ],
+      "author": "fan community",
+      "featured": false
+    },
+    {
+      "id": "here-come-the-cats",
+      "title": "Here Come The Cats",
+      "package": "com.HereCpmeTheCatsSmashyPort",
+      "versionName": "1.0.0",
+      "versionCode": 1,
+      "sizeBytes": 147322753,
+      "category": "deltarune",
+      "categories": [
+        "deltarune"
+      ],
+      "icon": "icons/here-come-the-cats.webp",
+      "file": "here-come-the-cats.apk",
+      "sha256": "40e9d8323423987bc1be0f44b39de3068c8d0108f59cb9c26673dfce331fe9ab",
+      "url": "https://github.com/evstratov15666-sudo/deltastore/releases/download/deltarune/here-come-the-cats.apk",
+      "descRu": "Р¤Р°РЅ-РёРіСЂР° РїРѕ Deltarune РїСЂРѕ РєРѕС‚РѕРІ, РІС‚РѕСЂРіР°СЋС‰РёС…СЃСЏ РІ РўС‘РјРЅС‹Р№ РјРёСЂ.",
+      "descEn": "A Deltarune fan game about cats invading the Dark World.",
+      "tags": [
+        "Deltarune",
+        "comedy"
+      ],
+      "author": "SmashyPort",
+      "featured": false
+    },
+    {
+      "id": "kaizo-jevil",
+      "title": "Kaizo Jevil",
+      "package": "com.bincez.kj",
+      "versionName": "0.1.0",
+      "versionCode": 3000000,
+      "sizeBytes": 91516497,
+      "category": "deltarune",
+      "categories": [
+        "deltarune"
+      ],
+      "icon": "icons/kaizo-jevil.png",
+      "file": "kaizo-jevil.apk",
+      "sha256": "2fb1ca27615f35fd2472b03978a29633f34abd9217095fafc9bcd65faacac826",
+      "url": "https://github.com/evstratov15666-sudo/deltastore/releases/download/deltarune/kaizo-jevil.apk",
+      "descRu": "РЈСЃР»РѕР¶РЅС‘РЅРЅР°СЏ РІРµСЂСЃРёСЏ Р±РѕСЏ СЃ Р”Р¶РµРІРёР»РѕРј. РћС€РёР±РєРё РїРѕС‡С‚Рё РЅРµ РїСЂРѕС‰Р°СЋС‚СЃСЏ.",
+      "descEn": "A harder version of the Jevil fight. Mistakes are barely forgiven.",
+      "tags": [
+        "Deltarune",
+        "boss",
+        "hardcore"
+      ],
+      "author": "TeamVedge",
+      "featured": false
+    },
+    {
+      "id": "kaizo-pink",
+      "title": "Kaizo Pink",
+      "package": "com.bincez.kp",
+      "versionName": "0.1.0",
+      "versionCode": 3000000,
+      "sizeBytes": 359035490,
+      "category": "deltarune",
+      "categories": [
+        "deltarune"
+      ],
+      "icon": "icons/kaizo-pink.png",
+      "file": "kaizo-pink.apk",
+      "sha256": "45d7d8d3ab882c3bd9a08d80cdbfd8ca55abb7e33eda0f6d9e622b218028a980",
+      "url": "https://github.com/evstratov15666-sudo/deltastore/releases/download/deltarune/kaizo-pink.apk",
+      "descRu": "РҐР°СЂРґРєРѕСЂРЅС‹Р№ Р±РѕСЃСЃ-С„Р°Р№С‚ РїРѕ Deltarune РѕС‚ TeamVedge. Р РѕР·РѕРІР°СЏ РІРµСЂСЃРёСЏ вЂ” РґР»СЏ Р»СЋР±РёС‚РµР»РµР№ СЃР»РѕР¶РЅРѕСЃС‚Рё.",
+      "descEn": "A hardcore Deltarune boss fight by TeamVedge. The pink version is for difficulty lovers.",
+      "tags": [
+        "Deltarune",
+        "boss",
+        "hardcore"
+      ],
+      "author": "TeamVedge",
+      "featured": false
+    },
+    {
+      "id": "kaizo-spamton",
+      "title": "Kaizo Spamton",
+      "package": "com.bincez.ksnwemk",
+      "versionName": "0.1.0",
+      "versionCode": 3000000,
+      "sizeBytes": 139305411,
+      "category": "deltarune",
+      "categories": [
+        "deltarune"
+      ],
+      "icon": "icons/kaizo-spamton.png",
+      "file": "kaizo-spamton.apk",
+      "sha256": "9419d988e4b038a7f15a0b2e3049b0e9b0473bef27df7372f76db543b8475369",
+      "url": "https://github.com/evstratov15666-sudo/deltastore/releases/download/deltarune/kaizo-spamton.apk",
+      "descRu": "РҐР°СЂРґРєРѕСЂРЅС‹Р№ Р±РѕР№ СЃРѕ РЎРїР°РјС‚РѕРЅРѕРј РѕС‚ TeamVedge.",
+      "descEn": "A hardcore Spamton fight by TeamVedge.",
+      "tags": [
+        "Deltarune",
+        "boss",
+        "Spamton"
+      ],
+      "author": "TeamVedge",
+      "featured": false
+    },
+    {
+      "id": "krisis-knightmare",
+      "title": "KRISIS KNIGHTMARE",
+      "package": "com.Nikita.Deltarunegismokhrisu",
+      "versionName": "1.0.0",
+      "versionCode": 1000000,
+      "sizeBytes": 162383429,
+      "category": "deltarune",
+      "categories": [
+        "deltarune"
+      ],
+      "icon": "icons/krisis-knightmare.png",
+      "file": "krisis-knightmare.apk",
+      "sha256": "f9979258a39d904258f0b241752a038218dba2e274867d73dbecf54c0ec0c30b",
+      "url": "https://github.com/evstratov15666-sudo/deltastore/releases/download/deltarune/krisis-knightmare.apk",
+      "descRu": "РњСЂР°С‡РЅР°СЏ С„Р°РЅ-РёРіСЂР° РїРѕ Deltarune СЃ Р С‹С†Р°СЂРµРј Рё СЃСЋСЂСЂРµР°Р»РёСЃС‚РёС‡РЅС‹РјРё Р±РѕСЏРјРё.",
+      "descEn": "A dark Deltarune fan game with the Knight and surreal battles.",
+      "tags": [
+        "Deltarune",
+        "Knight",
+        "horror"
+      ],
+      "author": "Nikita",
+      "featured": false
+    },
+    {
+      "id": "lambdarune",
+      "title": "LAMBDARUNE",
+      "package": "com.zet.lambdarune",
+      "versionName": "1.0.0",
+      "versionCode": 1000000,
+      "sizeBytes": 225259294,
+      "category": "deltarune",
+      "categories": [
+        "deltarune"
+      ],
+      "icon": "icons/lambdarune.png",
+      "file": "lambdarune.apk",
+      "sha256": "c5a864383803557b8601d7f001d877b6c54756bd430d5be99e0b9e71dce450c9",
+      "url": "https://github.com/evstratov15666-sudo/deltastore/releases/download/deltarune/lambdarune.apk",
+      "descRu": "Р­РєСЃРїРµСЂРёРјРµРЅС‚Р°Р»СЊРЅР°СЏ С„Р°РЅ-РёРіСЂР° РїРѕ Deltarune СЃ РЅРµРѕР±С‹С‡РЅРѕР№ РїРѕРґР°С‡РµР№.",
+      "descEn": "An experimental Deltarune fan game with an unusual presentation.",
+      "tags": [
+        "Deltarune",
+        "experimental"
+      ],
+      "author": "fan community",
+      "featured": false
+    },
+    {
+      "id": "mega-spamton",
+      "title": "Mega Spamton",
+      "package": "com.bincez.ms",
+      "versionName": "0.1.0",
+      "versionCode": 3000000,
+      "sizeBytes": 141991377,
+      "category": "deltarune",
+      "categories": [
+        "deltarune"
+      ],
+      "icon": "icons/mega-spamton.png",
+      "file": "mega-spamton.apk",
+      "sha256": "8b2f0f0eb4772f551b165d24ed72cf5ca4e1d2887365b59591072e7402fb5fae",
+      "url": "https://github.com/evstratov15666-sudo/deltastore/releases/download/deltarune/mega-spamton.apk",
+      "descRu": "Р‘РѕСЃСЃ-С„Р°Р№С‚ СЃ РіРёРіР°РЅС‚СЃРєРёРј РЎРїР°РјС‚РѕРЅРѕРј РѕС‚ TeamVedge.",
+      "descEn": "A boss fight against a giant Spamton by TeamVedge.",
+      "tags": [
+        "Deltarune",
+        "boss",
+        "Spamton"
+      ],
+      "author": "TeamVedge",
+      "featured": false
+    },
+    {
+      "id": "ralsei-flirts",
+      "title": "Ralsei Flirts With Kris",
+      "package": "org.hndteam.deltarune",
+      "versionName": "8.0.0",
+      "versionCode": 8000000,
+      "sizeBytes": 473922813,
+      "category": "deltarune",
+      "categories": [
+        "deltarune"
+      ],
+      "icon": "icons/ralsei-flirts.png",
+      "file": "ralsei-flirts.apk",
+      "sha256": "8e86bceb73196b9fbcbab90b1cd049a39ff077c690115f9ee7fdfdabdeaaee1e",
+      "url": "https://github.com/evstratov15666-sudo/deltastore/releases/download/deltarune/ralsei-flirts.apk",
+      "descRu": "РќРµР±РѕР»СЊС€РѕР№ РјРѕРґ/РёСЃС‚РѕСЂРёСЏ, РіРґРµ Р Р°Р»СЊР·РµРё С„Р»РёСЂС‚СѓРµС‚ СЃ РљСЂРёСЃ. Р’РµСЂСЃРёСЏ 8.0.0.",
+      "descEn": "A small mod/story where Ralsei flirts with Kris. Version 8.0.0.",
+      "tags": [
+        "Deltarune",
+        "mod",
+        "story"
+      ],
+      "author": "HND Team",
+      "featured": false
+    },
+    {
+      "id": "scampton",
+      "title": "Scampton The Greatest",
+      "package": "vedge.scamptonthegreatest.port",
+      "versionName": "1.0.0-@TeamVedge",
+      "versionCode": 25,
+      "sizeBytes": 61905330,
+      "category": "deltarune",
+      "categories": [
+        "deltarune"
+      ],
+      "icon": "icons/scampton.webp",
+      "file": "scampton.apk",
+      "sha256": "c362a870d3e6cb0e21da0075a144d8805da290aa2cb72d557ae8eb1d31efc796",
+      "url": "https://github.com/evstratov15666-sudo/deltastore/releases/download/deltarune/scampton.apk",
+      "descRu": "Р¤Р°РЅ-РёРіСЂР° РїСЂРѕ РЎРїР°РјС‚РѕРЅР° РѕС‚ TeamVedge: Р±РѕРё Рё С„РёСЂРјРµРЅРЅС‹Р№ СЋРјРѕСЂ.",
+      "descEn": "A Spamton fan game by TeamVedge: battles and signature humor.",
+      "tags": [
+        "Deltarune",
+        "Spamton",
+        "boss"
+      ],
+      "author": "TeamVedge",
+      "featured": false
+    },
+    {
+      "id": "starrune",
+      "title": "Starrune",
+      "package": "com.Nikita.KristalStarruneporup",
+      "versionName": "2.0.0",
+      "versionCode": 2,
+      "sizeBytes": 373347874,
+      "category": "deltarune",
+      "categories": [
+        "deltarune"
+      ],
+      "icon": "icons/starrune.png",
+      "file": "starrune.apk",
+      "sha256": "0eb11c31c41a501cdbd302a96fc17b5c4b08a80171c6ab3d247b65183fccde56",
+      "url": "https://github.com/evstratov15666-sudo/deltastore/releases/download/deltarune/starrune.apk",
+      "descRu": "Р¤Р°РЅ-РёРіСЂР° РїРѕ Deltarune СЃРѕ Р·РІС‘Р·РґРЅРѕР№ Р°С‚РјРѕСЃС„РµСЂРѕР№ Рё РЅРѕРІС‹РјРё РїРµСЂСЃРѕРЅР°Р¶Р°РјРё.",
+      "descEn": "A Deltarune fan game with a starry atmosphere and new characters.",
+      "tags": [
+        "Deltarune",
+        "story"
+      ],
+      "author": "Nikita",
+      "featured": false
+    },
+    {
+      "id": "steamton",
+      "title": "Steamton",
+      "package": "com.Steamton.MobileByznm",
+      "versionName": "0.0.0.1",
+      "versionCode": 1,
+      "sizeBytes": 14602110,
+      "category": "deltarune",
+      "categories": [
+        "deltarune"
+      ],
+      "icon": "icons/steamton.png",
+      "file": "steamton.apk",
+      "sha256": "3db66c8ba6f9f3dd9461be22505f4c19be50f7fd1dfa92d98c8b40aad8263f6c",
+      "url": "https://github.com/evstratov15666-sudo/deltastore/releases/download/deltarune/steamton.apk",
+      "descRu": "РњРёРЅРё-РёРіСЂР° РїСЂРѕ РЎРїР°РјС‚РѕРЅР° РІ СЃС‚РёР»Рµ Steam.",
+      "descEn": "A small Spamton mini-game in a Steam style.",
+      "tags": [
+        "Deltarune",
+        "Spamton",
+        "mini-game"
+      ],
+      "author": "fan community",
+      "featured": false
+    },
+    {
+      "id": "vs-sooze",
+      "title": "Vs. Sooze",
+      "package": "com.example.vssooze",
+      "versionName": "1.0.0",
+      "versionCode": 1,
+      "sizeBytes": 166741229,
+      "category": "deltarune",
+      "categories": [
+        "deltarune"
+      ],
+      "icon": "icons/vs-sooze.webp",
+      "file": "vs-sooze.apk",
+      "sha256": "6de4574077c86e0c0750a6ae12f7065680993f114d132ce0224db3a4b1ff7c27",
+      "url": "https://github.com/evstratov15666-sudo/deltastore/releases/download/deltarune/vs-sooze.apk",
+      "descRu": "Р¤Р°РЅ-Р±РѕР№ РїРѕ Deltarune РїСЂРѕС‚РёРІ РЎРѕСѓР·Р°.",
+      "descEn": "A Deltarune fan battle against Sooze.",
+      "tags": [
+        "Deltarune",
+        "battle"
+      ],
+      "author": "fan community",
+      "featured": false
+    },
+    {
+      "id": "another-knight",
+      "title": "ANOTHER KNIGHT..?",
+      "package": "com.bincez.ak",
+      "versionName": "0.1.0",
+      "versionCode": 3000000,
+      "sizeBytes": 270391650,
+      "category": "knights",
+      "categories": [
+        "knights"
+      ],
+      "icon": "icons/another-knight.png",
+      "file": "another-knight.apk",
+      "sha256": "70313d3092ef4ac9b43d3c7f0af992d8308004a07fa064c0544c47d835b79594",
+      "url": "https://github.com/evstratov15666-sudo/deltastore/releases/download/knights/another-knight.apk",
+      "descRu": "Р‘РѕСЃСЃ-С„Р°Р№С‚ СЃ Р С‹С†Р°СЂРµРј РѕС‚ TeamVedge: Р°Р»СЊС‚РµСЂРЅР°С‚РёРІРЅР°СЏ РІРµСЂСЃРёСЏ РІСЃС‚СЂРµС‡Рё.",
+      "descEn": "A Knight boss fight by TeamVedge: an alternate encounter.",
+      "tags": [
+        "Knight",
+        "boss",
+        "featured"
+      ],
+      "author": "TeamVedge",
+      "featured": true
+    },
+    {
+      "id": "knight-vs-lancer",
+      "title": "DELTARUNE: Knight Vs Lancer",
+      "package": "com.Kristal.KnightVSLancer",
+      "versionName": "0.0.88",
+      "versionCode": 10000088,
+      "sizeBytes": 38676560,
+      "category": "knights",
+      "categories": [
+        "knights"
+      ],
+      "icon": "icons/knight-vs-lancer.png",
+      "file": "knight-vs-lancer.apk",
+      "sha256": "21194bfcee8381c8c1b1af8841c85c2e064dce23dafc6d643490c223b0bba422",
+      "url": "https://github.com/evstratov15666-sudo/deltastore/releases/download/knights/knight-vs-lancer.apk",
+      "descRu": "Р‘РѕР№ Р С‹С†Р°СЂСЏ РїСЂРѕС‚РёРІ Р›Р°РЅСЃРµСЂР° РІ РґРµРєРѕСЂР°С†РёСЏС… Deltarune.",
+      "descEn": "The Knight versus Lancer in a Deltarune setting.",
+      "tags": [
+        "Knight",
+        "boss"
+      ],
+      "author": "Kristal",
+      "featured": false
+    },
+    {
+      "id": "frost-knight",
+      "title": "Frost Knight",
+      "package": "com.bincez.fk112",
+      "versionName": "0.1.0",
+      "versionCode": 3000000,
+      "sizeBytes": 227515166,
+      "category": "knights",
+      "categories": [
+        "knights"
+      ],
+      "icon": "icons/frost-knight.png",
+      "file": "frost-knight.apk",
+      "sha256": "51a72e90df28110337e3c9b21c2b4672007998e5410636bc4cd883af03b04148",
+      "url": "https://github.com/evstratov15666-sudo/deltastore/releases/download/knights/frost-knight.apk",
+      "descRu": "Р›РµРґСЏРЅР°СЏ РІРµСЂСЃРёСЏ Р С‹С†Р°СЂСЏ РѕС‚ TeamVedge: С…РѕР»РѕРґРЅС‹Р№ Р±РѕСЃСЃ-С„Р°Р№С‚.",
+      "descEn": "An icy Knight by TeamVedge: a cold boss fight.",
+      "tags": [
+        "Knight",
+        "boss"
+      ],
+      "author": "TeamVedge",
+      "featured": true
+    },
+    {
+      "id": "orange-roaring-knight",
+      "title": "Orange Roaring Knight",
+      "package": "com.bincez.ork",
+      "versionName": "0.1.0",
+      "versionCode": 3000000,
+      "sizeBytes": 265339685,
+      "category": "knights",
+      "categories": [
+        "knights"
+      ],
+      "icon": "icons/orange-roaring-knight.png",
+      "file": "orange-roaring-knight.apk",
+      "sha256": "99e5b5c621a6b9da9e61ce51e65d9c362f59c4c40fd86abaf6522cd202c25683",
+      "url": "https://github.com/evstratov15666-sudo/deltastore/releases/download/knights/orange-roaring-knight.apk",
+      "descRu": "РћРіРЅРµРЅРЅР°СЏ РІРµСЂСЃРёСЏ Р С‹С†Р°СЂСЏ РѕС‚ TeamVedge СЃ СЏСЂРѕСЃС‚РЅС‹РјРё Р°С‚Р°РєР°РјРё.",
+      "descEn": "A fiery Knight by TeamVedge with furious attacks.",
+      "tags": [
+        "Knight",
+        "boss"
+      ],
+      "author": "TeamVedge",
+      "featured": false
+    },
+    {
+      "id": "violet-knight",
+      "title": "Violet Knight",
+      "package": "com.bincez.vk",
+      "versionName": "0.1.0",
+      "versionCode": 3000000,
+      "sizeBytes": 233083479,
+      "category": "knights",
+      "categories": [
+        "knights"
+      ],
+      "icon": "icons/violet-knight.png",
+      "file": "violet-knight.apk",
+      "sha256": "0336802edbcb03af1b5e8c8c6d401b5332f2b6c9b5a330e7c6ead86d225bf1e7",
+      "url": "https://github.com/evstratov15666-sudo/deltastore/releases/download/knights/violet-knight.apk",
+      "descRu": "Р¤РёРѕР»РµС‚РѕРІР°СЏ РІРµСЂСЃРёСЏ Р С‹С†Р°СЂСЏ РѕС‚ TeamVedge.",
+      "descEn": "A violet version of the Knight by TeamVedge.",
+      "tags": [
+        "Knight",
+        "boss"
+      ],
+      "author": "TeamVedge",
+      "featured": false
+    },
+    {
+      "id": "vs-the-knight",
+      "title": "Vs. The Knight",
+      "package": "com.Nikita.DeltaruneFrostveimqmpVSKri",
+      "versionName": "1.1.6",
+      "versionCode": 1001006,
+      "sizeBytes": 251539547,
+      "category": "knights",
+      "categories": [
+        "knights"
+      ],
+      "icon": "icons/vs-the-knight.png",
+      "file": "vs-the-knight.apk",
+      "sha256": "65abac47455174f0c934c31f794ffc1c8eb68a3d1a37a66a0772076f498e8cfb",
+      "url": "https://github.com/evstratov15666-sudo/deltastore/releases/download/knights/vs-the-knight.apk",
+      "descRu": "РџРѕР»РЅРѕС†РµРЅРЅС‹Р№ Р±РѕР№ РїСЂРѕС‚РёРІ Р С‹С†Р°СЂСЏ РїРѕ Deltarune.",
+      "descEn": "A full Deltarune battle against the Knight.",
+      "tags": [
+        "Knight",
+        "boss"
+      ],
+      "author": "Nikita",
+      "featured": false
+    },
+    {
+      "id": "gta-v",
+      "title": "GTA V",
+      "package": "com.playgta5.launcher",
+      "versionName": "3.0.0",
+      "versionCode": 30,
+      "sizeBytes": 324122913,
+      "category": "other",
+      "categories": [
+        "other"
+      ],
+      "icon": "icons/gta-v.png",
+      "file": "gta-v.apk",
+      "sha256": "89f09c4e9c4d8f83d34f1a468d4ea3b0258ad85914aab2d7dbe042b1b568d4fd",
+      "url": "https://github.com/evstratov15666-sudo/deltastore/releases/download/other/gta-v.apk",
+      "descRu": "РЎС‚РѕСЂРѕРЅРЅРёР№ Р»Р°СѓРЅС‡РµСЂ, РЅРµ СЃРІСЏР·Р°РЅРЅС‹Р№ СЃ Undertale/Deltarune. Р”РѕР±Р°РІР»РµРЅ РІ СЂР°Р·РґРµР» В«Р”СЂСѓРіРѕРµВ».",
+      "descEn": "A third-party launcher unrelated to Undertale/Deltarune. Kept in the Other section.",
+      "tags": [
+        "other"
+      ],
+      "author": "unknown",
+      "featured": false
+    }
+  ]
+}
